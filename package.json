@@ -7,7 +7,7 @@
     "publish-aws": "redocly bundle specification/e-referrals-service-patient-care-api.yaml --dereferenced --remove-unused-components --ext json | poetry run python scripts/resolve_example_refs.py | poetry run python scripts/set_version.py | poetry run python scripts/populate_placeholders.py | poetry run python scripts/api-gateway-integration.py > build/e-referrals-service-patient-care-api-aws.json",
     "serve": "redocly preview-docs -p 5000 build/e-referrals-service-patient-care-api.json",
     "lint": "redocly lint specification/e-referrals-service-patient-care-api.yaml",
-    "check-licenses": "node_modules/.bin/license-checker --failOn GPL --failOn LGPL"
+    "check-licenses": "node_modules/.bin/license-checker-rseidelsohn --failOn GPL --failOn LGPL"
   },
   "author": "NHS Digital",
   "license": "MIT",
@@ -16,7 +16,11 @@
     "@redocly/cli": "^2.91.0"
   },
   "devDependencies": {
-    "license-checker": "^25.0.1",
+    "license-checker-rseidelsohn": "^4.4.2",
     "minimist": "^1.2.8"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   }
 }
