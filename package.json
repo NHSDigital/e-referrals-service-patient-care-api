@@ -16,7 +16,7 @@
     "@redocly/cli": "^2.91.0"
   },
   "devDependencies": {
-    "license-checker-rseidelsohn": "^4.4.2",
+    "license-checker-rseidelsohn": "^5.0.1",
     "minimist": "^1.2.8"
   },
   "overrides": {
