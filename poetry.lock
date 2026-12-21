@@ -2456,14 +2456,14 @@ crypto = ["cryptography (>=3.4.0)"]
 
 [[package]]
 name = "pyotp"
-version = "2.12.4"
+version = "2.12.5"
 description = "Python One Time Password Library"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "dev"]
 files = [
-    {file = "pyotp-2.12.4-py3-none-any.whl", hash = "sha256:1b7e4acda5f95b0bec4909fa0e49312f794f43578ff7ba91a930e63ad3a113e0"},
-    {file = "pyotp-2.12.4.tar.gz", hash = "sha256:3ec3b8eca50dbd6d62318f12449ea27fb289c6f38dc4b9f69e2eaaee17b7e215"},
+    {file = "pyotp-2.12.5-py3-none-any.whl", hash = "sha256:c1048a63b47a22bf59baa322f7799f0cac8fcf509d411fd1ca92dce0b087c827"},
+    {file = "pyotp-2.12.5.tar.gz", hash = "sha256:523736bbde58bfed2dc08876dbd58fceca051bf8f48ca553063b73f033cda54c"},
 ]
 
 [package.extras]
@@ -3264,4 +3264,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "8857e666cf9e98851663f0b43d9a63266bcaeccc11db44ff38ea526bb4895028"
+content-hash = "a2f340d41b054764f4b4a601bc07611f101d03a42d3ed3512708737ac7e10189"
